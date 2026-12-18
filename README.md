@@ -43,7 +43,7 @@ Initial counts verified across **16,195 rows** (Oct 19 – Nov 15):
 | `P01` | Customer | Akhilan | 18-12-2026 | Yes | `notes-P01.md.pdf` |
 | `P02` | Customer — Under 60 (18+) | Akhilan | 18-12-2026 | Yes | `notes-P02.md.pdf` |
 | `P03` | Customer | Akhilan | 18-12-2026 | Yes | `notes-P03.md.pdf` |
-| `P04` | Customer | Pending | — | — | Pending |
+| `P04` | Customer | K Varshitha | 17-12-2026 | Yes | Pending |
 
 Additional guides prepared:
 - `CareLine_Customer_Interview_Workbook_P01_P04.pdf` (16-question printable Research Plan workbook)
