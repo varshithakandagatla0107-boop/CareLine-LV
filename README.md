@@ -79,3 +79,5 @@ Additional guides prepared:
 - **Traceable Evidence:** Every persona trait, journey pain point, and before/after design change traces back to a coded interview observation (`P01-01`, `R01-01`, etc.) or a reproducible register figure.
 - **Separate Test Pool:** Usability test participants (`U01–U05`) must be different individuals from interviewees (`P01–P04`, `R01–R02`).
 - **Accessibility:** Minimum 4.5:1 contrast, ≥ 44pt touch targets, no information conveyed by colour alone, one-handed small-phone usability, and clear Hindi/English readability for 60+ users.
+- ## Figma Link
+- https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=7-2&t=NgeK2aKWlWLknLfy-1
