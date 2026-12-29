@@ -1,0 +1,11 @@
+# CareLine Phase 1 v1.0 – Usability Design Changes
+
+[Figma: Change Log page](https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=7-3)
+
+**Status: draft. Test evidence still to be added.**
+
+| # | Screen | Change | Test evidence |
+|---|---|---|---|
+| 1 | 05 Review & Fasting | Fasting instructions moved into a high-contrast box with the stop-eating time (09:00 PM) and a required checkbox | PENDING |
+| 2 | 04 Address & Landmark | Single address box split into house/floor, area, required landmark, gate note and map pin | PENDING |
+| 3 | 07 Morning Arrival | Added three-step status bar, narrower arrival window, delay alert and 5-minute wait / 2-call note | PENDING |
