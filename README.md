@@ -81,3 +81,13 @@ Additional guides prepared:
 - **Accessibility:** Minimum 4.5:1 contrast, ≥ 44pt touch targets, no information conveyed by colour alone, one-handed small-phone usability, and clear Hindi/English readability for 60+ users.
 - ## Figma Link
 - https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=7-2&t=NgeK2aKWlWLknLfy-1
+
+# CareLine Phase 1 v1.0 – Usability Design Changes
+
+[Figma: Change Log page](https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=7-3)
+
+| # | Screen | Change | Test evidence |
+|---|---|---|---|
+| 1 | 05 Review & Fasting | Fasting instructions moved into a high-contrast box with the stop-eating time (09:00 PM) and a required checkbox | https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=86-6&t=XIeoXr0cPKyYRN4s-1 |
+| 2 | 04 Address & Landmark | Single address box split into house/floor, area, required landmark, gate note and map pin | https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=86-59&t=XIeoXr0cPKyYRN4s-1 |
+| 3 | 07 Morning Arrival | Added three-step status bar, narrower arrival window, delay alert and 5-minute wait / 2-call note | https://www.figma.com/design/57edMxvEr0RCwhTXRgXyby/CareLine-Phase-1-v1.0?node-id=86-111&t=XIeoXr0cPKyYRN4s-1 |
